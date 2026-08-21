@@ -73,6 +73,8 @@ public static class ValorantDescriptors
         catalog.Add(WraithDescriptors.CreateDescriptors());
         catalog.Add(WushuDescriptors.CreateDescriptors());
 
+        catalog.Add(new AssaultRifleGunDescriptor());
+
         catalog.Add(new AresAbilitySystemComponentDescriptor());
         catalog.Add(new AresAttributeSetDescriptor());
         catalog.Add(new AmmoComponentDescriptor());
